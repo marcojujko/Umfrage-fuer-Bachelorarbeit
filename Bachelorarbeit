@@ -1,0 +1,6 @@
+<script>
+let rnd = Math.random() < 0.5;
+window.location = rnd
+  ? "https://forms.office.com/Pages/ResponsePage.aspx?id=W4-dIImpoEa-YqkJ7wMr0faEAIBV6FtLp762TvuM4aNUQUQ1ODFFN0ZBREo4NTZHUlZYUURPRTFSNC4u"
+  : "https://forms.office.com/Pages/ResponsePage.aspx?id=W4-dIImpoEa-YqkJ7wMr0faEAIBV6FtLp762TvuM4aNUMTM3SFVUMlM0MVRYNUVZRDhBWVdRS0QyMi4u";
+</script>
